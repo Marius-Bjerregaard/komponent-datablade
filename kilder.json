@@ -1559,11 +1559,6 @@
    "url": "https://www.renesas.com/us/en/document/dst/hip4082-datasheet"
   }
  ],
- "IRF530": [
-  {
-   "url": "datablade/IRF530.pdf"
-  }
- ],
  "IRF540": [
   {
    "url": "https://www.infineon.com/dgdl/irf540npbf.pdf"
@@ -1694,22 +1689,12 @@
    "url": "https://www.onsemi.com/download/data-sheet/pdf/mc7800-d.pdf"
   }
  ],
- "LM7810": [
-  {
-   "url": "https://www.onsemi.com/download/data-sheet/pdf/mc7800-d.pdf"
-  }
- ],
  "LM7812": [
   {
    "url": "https://www.onsemi.com/download/data-sheet/pdf/mc7800-d.pdf"
   }
  ],
  "LM7815": [
-  {
-   "url": "https://www.onsemi.com/download/data-sheet/pdf/mc7800-d.pdf"
-  }
- ],
- "LM7820": [
   {
    "url": "https://www.onsemi.com/download/data-sheet/pdf/mc7800-d.pdf"
   }
@@ -2087,16 +2072,6 @@
  "TIP142": [
   {
    "url": "https://www.onsemi.com/download/data-sheet/pdf/tip140-d.pdf"
-  }
- ],
- "BC108": [
-  {
-   "url": "https://www.st.com/resource/en/datasheet/bc107.pdf"
-  }
- ],
- "BC109": [
-  {
-   "url": "https://www.st.com/resource/en/datasheet/bc107.pdf"
   }
  ],
  "1.5KE7V5": [
