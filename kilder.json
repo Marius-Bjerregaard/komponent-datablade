@@ -1918,5 +1918,1347 @@
   {
    "url": "https://www.st.com/resource/en/datasheet/uln2801a.pdf"
   }
+ ],
+ "74LS13": [
+  {
+   "url": "https://www.ti.com/lit/ds/symlink/sn74ls13.pdf",
+   "alt": [
+    "https://www.ti.com/lit/ds/symlink/sn74ls13a.pdf",
+    "https://www.ti.com/lit/ds/symlink/sn74ls13b.pdf",
+    "https://www.ti.com/lit/ds/symlink/sn54ls13.pdf",
+    "https://www.ti.com/lit/ds/symlink/sn54ls13a.pdf"
+   ]
+  }
+ ],
+ "74LS22": [
+  {
+   "url": "https://www.ti.com/lit/ds/symlink/sn74ls22.pdf",
+   "alt": [
+    "https://www.ti.com/lit/ds/symlink/sn74ls22a.pdf",
+    "https://www.ti.com/lit/ds/symlink/sn74ls22b.pdf",
+    "https://www.ti.com/lit/ds/symlink/sn54ls22.pdf",
+    "https://www.ti.com/lit/ds/symlink/sn54ls22a.pdf"
+   ]
+  }
+ ],
+ "74LS28": [
+  {
+   "url": "https://www.ti.com/lit/ds/symlink/sn74ls28.pdf",
+   "alt": [
+    "https://www.ti.com/lit/ds/symlink/sn74ls28a.pdf",
+    "https://www.ti.com/lit/ds/symlink/sn74ls28b.pdf",
+    "https://www.ti.com/lit/ds/symlink/sn54ls28.pdf",
+    "https://www.ti.com/lit/ds/symlink/sn54ls28a.pdf"
+   ]
+  }
+ ],
+ "74LS40": [
+  {
+   "url": "https://www.ti.com/lit/ds/symlink/sn74ls40.pdf",
+   "alt": [
+    "https://www.ti.com/lit/ds/symlink/sn74ls40a.pdf",
+    "https://www.ti.com/lit/ds/symlink/sn74ls40b.pdf",
+    "https://www.ti.com/lit/ds/symlink/sn54ls40.pdf",
+    "https://www.ti.com/lit/ds/symlink/sn54ls40a.pdf"
+   ]
+  }
+ ],
+ "74LS76": [
+  {
+   "url": "https://www.ti.com/lit/ds/symlink/sn74ls76a.pdf",
+   "alt": [
+    "https://www.ti.com/lit/ds/symlink/sn74ls76.pdf",
+    "https://www.ti.com/lit/ds/symlink/sn74ls76b.pdf",
+    "https://www.ti.com/lit/ds/symlink/sn54ls76.pdf",
+    "https://www.ti.com/lit/ds/symlink/sn54ls76a.pdf"
+   ]
+  }
+ ],
+ "74LS133": [
+  {
+   "url": "https://www.ti.com/lit/ds/symlink/sn74ls133.pdf",
+   "alt": [
+    "https://www.ti.com/lit/ds/symlink/sn74ls133a.pdf",
+    "https://www.ti.com/lit/ds/symlink/sn74ls133b.pdf",
+    "https://www.ti.com/lit/ds/symlink/sn54ls133.pdf",
+    "https://www.ti.com/lit/ds/symlink/sn54ls133a.pdf"
+   ]
+  }
+ ],
+ "74LS152": [
+  {
+   "url": "https://www.ti.com/lit/ds/symlink/sn74ls152.pdf",
+   "alt": [
+    "https://www.ti.com/lit/ds/symlink/sn74ls152a.pdf",
+    "https://www.ti.com/lit/ds/symlink/sn74ls152b.pdf",
+    "https://www.ti.com/lit/ds/symlink/sn54ls152.pdf",
+    "https://www.ti.com/lit/ds/symlink/sn54ls152a.pdf"
+   ]
+  }
+ ],
+ "74LS154": [
+  {
+   "url": "https://www.ti.com/lit/ds/symlink/sn74ls154.pdf",
+   "alt": [
+    "https://www.ti.com/lit/ds/symlink/sn74ls154a.pdf",
+    "https://www.ti.com/lit/ds/symlink/sn74ls154b.pdf",
+    "https://www.ti.com/lit/ds/symlink/sn54ls154.pdf",
+    "https://www.ti.com/lit/ds/symlink/sn54ls154a.pdf"
+   ]
+  }
+ ],
+ "74LS167": [
+  {
+   "url": "https://www.ti.com/lit/ds/symlink/sn74ls167.pdf",
+   "alt": [
+    "https://www.ti.com/lit/ds/symlink/sn74ls167a.pdf",
+    "https://www.ti.com/lit/ds/symlink/sn74ls167b.pdf",
+    "https://www.ti.com/lit/ds/symlink/sn54ls167.pdf",
+    "https://www.ti.com/lit/ds/symlink/sn54ls167a.pdf"
+   ]
+  }
+ ],
+ "74LS168": [
+  {
+   "url": "https://www.ti.com/lit/ds/symlink/sn74ls168.pdf",
+   "alt": [
+    "https://www.ti.com/lit/ds/symlink/sn74ls168a.pdf",
+    "https://www.ti.com/lit/ds/symlink/sn74ls168b.pdf",
+    "https://www.ti.com/lit/ds/symlink/sn54ls168.pdf",
+    "https://www.ti.com/lit/ds/symlink/sn54ls168a.pdf"
+   ]
+  }
+ ],
+ "74LS195": [
+  {
+   "url": "https://www.ti.com/lit/ds/symlink/sn74ls195.pdf",
+   "alt": [
+    "https://www.ti.com/lit/ds/symlink/sn74ls195a.pdf",
+    "https://www.ti.com/lit/ds/symlink/sn74ls195b.pdf",
+    "https://www.ti.com/lit/ds/symlink/sn54ls195.pdf",
+    "https://www.ti.com/lit/ds/symlink/sn54ls195a.pdf"
+   ]
+  }
+ ],
+ "74LS196": [
+  {
+   "url": "https://www.ti.com/lit/ds/symlink/sn74ls197.pdf",
+   "alt": [
+    "https://www.ti.com/lit/ds/symlink/sn74ls196.pdf"
+   ]
+  }
+ ],
+ "74LS197": [
+  {
+   "url": "https://www.ti.com/lit/ds/symlink/sn74ls197.pdf",
+   "alt": [
+    "https://www.ti.com/lit/ds/symlink/sn74ls196.pdf"
+   ]
+  }
+ ],
+ "74LS260": [
+  {
+   "url": "https://www.ti.com/lit/ds/symlink/sn74ls260.pdf",
+   "alt": [
+    "https://www.ti.com/lit/ds/symlink/sn74ls260a.pdf",
+    "https://www.ti.com/lit/ds/symlink/sn74ls260b.pdf",
+    "https://www.ti.com/lit/ds/symlink/sn54ls260.pdf",
+    "https://www.ti.com/lit/ds/symlink/sn54ls260a.pdf"
+   ]
+  }
+ ],
+ "74LS322": [
+  {
+   "url": "https://www.ti.com/lit/ds/symlink/sn74ls322.pdf",
+   "alt": [
+    "https://www.ti.com/lit/ds/symlink/sn74ls322a.pdf",
+    "https://www.ti.com/lit/ds/symlink/sn74ls322b.pdf",
+    "https://www.ti.com/lit/ds/symlink/sn54ls322.pdf",
+    "https://www.ti.com/lit/ds/symlink/sn54ls322a.pdf"
+   ]
+  }
+ ],
+ "74LS352": [
+  {
+   "url": "https://www.ti.com/lit/ds/symlink/sn74ls352.pdf",
+   "alt": [
+    "https://www.ti.com/lit/ds/symlink/sn74ls352a.pdf",
+    "https://www.ti.com/lit/ds/symlink/sn74ls352b.pdf",
+    "https://www.ti.com/lit/ds/symlink/sn54ls352.pdf",
+    "https://www.ti.com/lit/ds/symlink/sn54ls352a.pdf"
+   ]
+  }
+ ],
+ "74LS353": [
+  {
+   "url": "https://www.ti.com/lit/ds/symlink/sn74ls353.pdf",
+   "alt": [
+    "https://www.ti.com/lit/ds/symlink/sn74ls353a.pdf",
+    "https://www.ti.com/lit/ds/symlink/sn74ls353b.pdf",
+    "https://www.ti.com/lit/ds/symlink/sn54ls353.pdf",
+    "https://www.ti.com/lit/ds/symlink/sn54ls353a.pdf"
+   ]
+  }
+ ],
+ "74LS424": [
+  {
+   "url": "https://www.ti.com/lit/ds/symlink/sn74ls424.pdf",
+   "alt": [
+    "https://www.ti.com/lit/ds/symlink/sn74ls424a.pdf",
+    "https://www.ti.com/lit/ds/symlink/sn74ls424b.pdf",
+    "https://www.ti.com/lit/ds/symlink/sn54ls424.pdf",
+    "https://www.ti.com/lit/ds/symlink/sn54ls424a.pdf"
+   ]
+  }
+ ],
+ "74LS490": [
+  {
+   "url": "https://www.ti.com/lit/ds/symlink/sn74ls490.pdf",
+   "alt": [
+    "https://www.ti.com/lit/ds/symlink/sn74ls490a.pdf",
+    "https://www.ti.com/lit/ds/symlink/sn74ls490b.pdf",
+    "https://www.ti.com/lit/ds/symlink/sn54ls490.pdf",
+    "https://www.ti.com/lit/ds/symlink/sn54ls490a.pdf"
+   ]
+  }
+ ],
+ "74LS160": [
+  {
+   "url": "https://www.ti.com/lit/ds/symlink/sn74ls161a.pdf",
+   "alt": [
+    "https://www.ti.com/lit/ds/symlink/sn74ls160a.pdf"
+   ]
+  }
+ ],
+ "74LS162": [
+  {
+   "url": "https://www.ti.com/lit/ds/symlink/sn74ls161a.pdf",
+   "alt": [
+    "https://www.ti.com/lit/ds/symlink/sn74ls162a.pdf"
+   ]
+  }
+ ],
+ "74LS190": [
+  {
+   "url": "https://www.ti.com/lit/ds/symlink/sn74ls191.pdf"
+  }
+ ],
+ "74LS192": [
+  {
+   "url": "https://www.ti.com/lit/ds/symlink/sn74ls193.pdf"
+  }
+ ],
+ "74LS576": [
+  {
+   "url": "https://www.ti.com/lit/ds/symlink/sn74ls576.pdf",
+   "alt": [
+    "https://www.ti.com/lit/ds/symlink/sn74ls576a.pdf",
+    "https://www.ti.com/lit/ds/symlink/sn74ls576b.pdf",
+    "https://www.ti.com/lit/ds/symlink/sn54ls576.pdf",
+    "https://www.ti.com/lit/ds/symlink/sn54ls576a.pdf",
+    "https://www.ti.com/lit/ds/symlink/sn74als576b.pdf"
+   ]
+  }
+ ],
+ "74HC51": [
+  {
+   "url": "https://www.ti.com/lit/ds/symlink/sn74hc51.pdf",
+   "alt": [
+    "https://www.ti.com/lit/ds/symlink/cd74hc51.pdf",
+    "https://assets.nexperia.com/documents/data-sheet/74HC_HCT51.pdf",
+    "https://assets.nexperia.com/documents/data-sheet/74HC51.pdf",
+    "https://www.onsemi.com/download/data-sheet/pdf/mc74hc51a-d.pdf",
+    "https://www.onsemi.com/download/data-sheet/pdf/mc74hc51-d.pdf"
+   ]
+  }
+ ],
+ "74HC133": [
+  {
+   "url": "https://www.ti.com/lit/ds/symlink/sn74hc133.pdf",
+   "alt": [
+    "https://www.ti.com/lit/ds/symlink/cd74hc133.pdf",
+    "https://assets.nexperia.com/documents/data-sheet/74HC_HCT133.pdf",
+    "https://assets.nexperia.com/documents/data-sheet/74HC133.pdf",
+    "https://www.onsemi.com/download/data-sheet/pdf/mc74hc133a-d.pdf",
+    "https://www.onsemi.com/download/data-sheet/pdf/mc74hc133-d.pdf"
+   ]
+  }
+ ],
+ "74HC242": [
+  {
+   "url": "https://www.ti.com/lit/ds/symlink/sn74hc242.pdf",
+   "alt": [
+    "https://www.ti.com/lit/ds/symlink/cd74hc242.pdf",
+    "https://assets.nexperia.com/documents/data-sheet/74HC_HCT242.pdf",
+    "https://assets.nexperia.com/documents/data-sheet/74HC242.pdf",
+    "https://www.onsemi.com/download/data-sheet/pdf/mc74hc242a-d.pdf",
+    "https://www.onsemi.com/download/data-sheet/pdf/mc74hc242-d.pdf"
+   ]
+  }
+ ],
+ "74HC279": [
+  {
+   "url": "https://www.ti.com/lit/ds/symlink/sn74hc279.pdf",
+   "alt": [
+    "https://www.ti.com/lit/ds/symlink/cd74hc279.pdf",
+    "https://assets.nexperia.com/documents/data-sheet/74HC_HCT279.pdf",
+    "https://assets.nexperia.com/documents/data-sheet/74HC279.pdf",
+    "https://www.onsemi.com/download/data-sheet/pdf/mc74hc279a-d.pdf",
+    "https://www.onsemi.com/download/data-sheet/pdf/mc74hc279-d.pdf"
+   ]
+  }
+ ],
+ "74HC690": [
+  {
+   "url": "https://www.ti.com/lit/ds/symlink/sn74hc690.pdf",
+   "alt": [
+    "https://www.ti.com/lit/ds/symlink/cd74hc690.pdf",
+    "https://assets.nexperia.com/documents/data-sheet/74HC_HCT690.pdf",
+    "https://assets.nexperia.com/documents/data-sheet/74HC690.pdf",
+    "https://www.onsemi.com/download/data-sheet/pdf/mc74hc690a-d.pdf",
+    "https://www.onsemi.com/download/data-sheet/pdf/mc74hc690-d.pdf"
+   ]
+  }
+ ],
+ "74HC696": [
+  {
+   "url": "https://www.ti.com/lit/ds/symlink/sn74hc696.pdf",
+   "alt": [
+    "https://www.ti.com/lit/ds/symlink/cd74hc696.pdf",
+    "https://assets.nexperia.com/documents/data-sheet/74HC_HCT696.pdf",
+    "https://assets.nexperia.com/documents/data-sheet/74HC696.pdf",
+    "https://www.onsemi.com/download/data-sheet/pdf/mc74hc696a-d.pdf",
+    "https://www.onsemi.com/download/data-sheet/pdf/mc74hc696-d.pdf"
+   ]
+  }
+ ],
+ "74HC808": [
+  {
+   "url": "https://www.ti.com/lit/ds/symlink/sn74hc808.pdf",
+   "alt": [
+    "https://www.ti.com/lit/ds/symlink/cd74hc808.pdf",
+    "https://assets.nexperia.com/documents/data-sheet/74HC_HCT808.pdf",
+    "https://assets.nexperia.com/documents/data-sheet/74HC808.pdf",
+    "https://www.onsemi.com/download/data-sheet/pdf/mc74hc808a-d.pdf",
+    "https://www.onsemi.com/download/data-sheet/pdf/mc74hc808-d.pdf"
+   ]
+  }
+ ],
+ "74HC4072": [
+  {
+   "url": "https://www.ti.com/lit/ds/symlink/sn74hc4072.pdf",
+   "alt": [
+    "https://www.ti.com/lit/ds/symlink/cd74hc4072.pdf",
+    "https://assets.nexperia.com/documents/data-sheet/74HC_HCT4072.pdf",
+    "https://assets.nexperia.com/documents/data-sheet/74HC4072.pdf",
+    "https://www.onsemi.com/download/data-sheet/pdf/mc74hc4072a-d.pdf",
+    "https://www.onsemi.com/download/data-sheet/pdf/mc74hc4072-d.pdf"
+   ]
+  }
+ ],
+ "74HC7292": [
+  {
+   "url": "https://www.ti.com/lit/ds/symlink/sn74hc7292.pdf",
+   "alt": [
+    "https://www.ti.com/lit/ds/symlink/cd74hc7292.pdf",
+    "https://assets.nexperia.com/documents/data-sheet/74HC_HCT7292.pdf",
+    "https://assets.nexperia.com/documents/data-sheet/74HC7292.pdf",
+    "https://www.onsemi.com/download/data-sheet/pdf/mc74hc7292a-d.pdf",
+    "https://www.onsemi.com/download/data-sheet/pdf/mc74hc7292-d.pdf"
+   ]
+  }
+ ],
+ "74HCT00": [
+  {
+   "url": "https://www.ti.com/lit/ds/symlink/cd74hct00.pdf",
+   "alt": [
+    "https://www.ti.com/lit/ds/symlink/sn74hct00.pdf",
+    "https://assets.nexperia.com/documents/data-sheet/74HC_HCT00.pdf",
+    "https://assets.nexperia.com/documents/data-sheet/74HCT00.pdf",
+    "https://www.ti.com/lit/ds/symlink/cd74hc00.pdf"
+   ]
+  }
+ ],
+ "74HCT74": [
+  {
+   "url": "https://www.ti.com/lit/ds/symlink/cd74hct74.pdf",
+   "alt": [
+    "https://www.ti.com/lit/ds/symlink/sn74hct74.pdf",
+    "https://assets.nexperia.com/documents/data-sheet/74HC_HCT74.pdf",
+    "https://assets.nexperia.com/documents/data-sheet/74HCT74.pdf",
+    "https://www.ti.com/lit/ds/symlink/cd74hc74.pdf"
+   ]
+  }
+ ],
+ "74HCT75": [
+  {
+   "url": "https://www.ti.com/lit/ds/symlink/cd74hct75.pdf",
+   "alt": [
+    "https://www.ti.com/lit/ds/symlink/sn74hct75.pdf",
+    "https://assets.nexperia.com/documents/data-sheet/74HC_HCT75.pdf",
+    "https://assets.nexperia.com/documents/data-sheet/74HCT75.pdf",
+    "https://www.ti.com/lit/ds/symlink/cd74hc75.pdf"
+   ]
+  }
+ ],
+ "74HCT109": [
+  {
+   "url": "https://www.ti.com/lit/ds/symlink/cd74hct109.pdf",
+   "alt": [
+    "https://www.ti.com/lit/ds/symlink/sn74hct109.pdf",
+    "https://assets.nexperia.com/documents/data-sheet/74HC_HCT109.pdf",
+    "https://assets.nexperia.com/documents/data-sheet/74HCT109.pdf",
+    "https://www.ti.com/lit/ds/symlink/cd74hc109.pdf"
+   ]
+  }
+ ],
+ "74HCT125": [
+  {
+   "url": "https://www.ti.com/lit/ds/symlink/cd74hct125.pdf",
+   "alt": [
+    "https://www.ti.com/lit/ds/symlink/sn74hct125.pdf",
+    "https://assets.nexperia.com/documents/data-sheet/74HC_HCT125.pdf",
+    "https://assets.nexperia.com/documents/data-sheet/74HCT125.pdf",
+    "https://www.ti.com/lit/ds/symlink/cd74hc125.pdf"
+   ]
+  }
+ ],
+ "74HCT132": [
+  {
+   "url": "https://www.ti.com/lit/ds/symlink/cd74hct132.pdf",
+   "alt": [
+    "https://www.ti.com/lit/ds/symlink/sn74hct132.pdf",
+    "https://assets.nexperia.com/documents/data-sheet/74HC_HCT132.pdf",
+    "https://assets.nexperia.com/documents/data-sheet/74HCT132.pdf",
+    "https://www.ti.com/lit/ds/symlink/cd74hc132.pdf"
+   ]
+  }
+ ],
+ "74HCT153": [
+  {
+   "url": "https://www.ti.com/lit/ds/symlink/cd74hct153.pdf",
+   "alt": [
+    "https://www.ti.com/lit/ds/symlink/sn74hct153.pdf",
+    "https://assets.nexperia.com/documents/data-sheet/74HC_HCT153.pdf",
+    "https://assets.nexperia.com/documents/data-sheet/74HCT153.pdf",
+    "https://www.ti.com/lit/ds/symlink/cd74hc153.pdf"
+   ]
+  }
+ ],
+ "74HCT175": [
+  {
+   "url": "https://www.ti.com/lit/ds/symlink/cd74hct175.pdf",
+   "alt": [
+    "https://www.ti.com/lit/ds/symlink/sn74hct175.pdf",
+    "https://assets.nexperia.com/documents/data-sheet/74HC_HCT175.pdf",
+    "https://assets.nexperia.com/documents/data-sheet/74HCT175.pdf",
+    "https://www.ti.com/lit/ds/symlink/cd74hc175.pdf"
+   ]
+  }
+ ],
+ "74HCT240": [
+  {
+   "url": "https://www.ti.com/lit/ds/symlink/cd74hct240.pdf",
+   "alt": [
+    "https://www.ti.com/lit/ds/symlink/sn74hct240.pdf",
+    "https://assets.nexperia.com/documents/data-sheet/74HC_HCT240.pdf",
+    "https://assets.nexperia.com/documents/data-sheet/74HCT240.pdf",
+    "https://www.ti.com/lit/ds/symlink/cd74hc240.pdf"
+   ]
+  }
+ ],
+ "74HCT241": [
+  {
+   "url": "https://www.ti.com/lit/ds/symlink/cd74hct241.pdf",
+   "alt": [
+    "https://www.ti.com/lit/ds/symlink/sn74hct241.pdf",
+    "https://assets.nexperia.com/documents/data-sheet/74HC_HCT241.pdf",
+    "https://assets.nexperia.com/documents/data-sheet/74HCT241.pdf",
+    "https://www.ti.com/lit/ds/symlink/cd74hc241.pdf"
+   ]
+  }
+ ],
+ "74HCT243": [
+  {
+   "url": "https://www.ti.com/lit/ds/symlink/cd74hct243.pdf",
+   "alt": [
+    "https://www.ti.com/lit/ds/symlink/sn74hct243.pdf",
+    "https://assets.nexperia.com/documents/data-sheet/74HC_HCT243.pdf",
+    "https://assets.nexperia.com/documents/data-sheet/74HCT243.pdf",
+    "https://www.ti.com/lit/ds/symlink/cd74hc243.pdf"
+   ]
+  }
+ ],
+ "74HCT244": [
+  {
+   "url": "https://www.ti.com/lit/ds/symlink/cd74hct244.pdf",
+   "alt": [
+    "https://www.ti.com/lit/ds/symlink/sn74hct244.pdf",
+    "https://assets.nexperia.com/documents/data-sheet/74HC_HCT244.pdf",
+    "https://assets.nexperia.com/documents/data-sheet/74HCT244.pdf",
+    "https://www.ti.com/lit/ds/symlink/cd74hc244.pdf"
+   ]
+  }
+ ],
+ "74HCT541": [
+  {
+   "url": "https://www.ti.com/lit/ds/symlink/cd74hct541.pdf",
+   "alt": [
+    "https://www.ti.com/lit/ds/symlink/sn74hct541.pdf",
+    "https://assets.nexperia.com/documents/data-sheet/74HC_HCT541.pdf",
+    "https://assets.nexperia.com/documents/data-sheet/74HCT541.pdf",
+    "https://www.ti.com/lit/ds/symlink/cd74hc541.pdf"
+   ]
+  }
+ ],
+ "74HCT574": [
+  {
+   "url": "https://www.ti.com/lit/ds/symlink/cd74hct574.pdf",
+   "alt": [
+    "https://www.ti.com/lit/ds/symlink/sn74hct574.pdf",
+    "https://assets.nexperia.com/documents/data-sheet/74HC_HCT574.pdf",
+    "https://assets.nexperia.com/documents/data-sheet/74HCT574.pdf",
+    "https://www.ti.com/lit/ds/symlink/cd74hc574.pdf"
+   ]
+  }
+ ],
+ "4006": [
+  {
+   "url": "https://www.ti.com/lit/ds/symlink/cd4006b.pdf",
+   "alt": [
+    "https://www.ti.com/lit/ds/symlink/cd4006.pdf",
+    "https://www.onsemi.com/download/data-sheet/pdf/mc14006b-d.pdf",
+    "https://www.onsemi.com/download/data-sheet/pdf/mc14006-d.pdf",
+    "https://assets.nexperia.com/documents/data-sheet/HEF4006B.pdf"
+   ]
+  }
+ ],
+ "4412": [
+  {
+   "url": "https://www.ti.com/lit/ds/symlink/cd4412b.pdf",
+   "alt": [
+    "https://www.ti.com/lit/ds/symlink/cd4412.pdf",
+    "https://www.onsemi.com/download/data-sheet/pdf/mc14412b-d.pdf",
+    "https://www.onsemi.com/download/data-sheet/pdf/mc14412-d.pdf",
+    "https://assets.nexperia.com/documents/data-sheet/HEF4412B.pdf"
+   ]
+  }
+ ],
+ "4430": [
+  {
+   "url": "https://www.ti.com/lit/ds/symlink/cd4430b.pdf",
+   "alt": [
+    "https://www.ti.com/lit/ds/symlink/cd4430.pdf",
+    "https://www.onsemi.com/download/data-sheet/pdf/mc14430b-d.pdf",
+    "https://www.onsemi.com/download/data-sheet/pdf/mc14430-d.pdf",
+    "https://assets.nexperia.com/documents/data-sheet/HEF4430B.pdf"
+   ]
+  }
+ ],
+ "4526": [
+  {
+   "url": "https://www.ti.com/lit/ds/symlink/cd4526b.pdf",
+   "alt": [
+    "https://www.ti.com/lit/ds/symlink/cd4526.pdf",
+    "https://www.onsemi.com/download/data-sheet/pdf/mc14526b-d.pdf",
+    "https://www.onsemi.com/download/data-sheet/pdf/mc14526-d.pdf",
+    "https://assets.nexperia.com/documents/data-sheet/HEF4526B.pdf"
+   ]
+  }
+ ],
+ "4528": [
+  {
+   "url": "https://www.ti.com/lit/ds/symlink/cd4528b.pdf",
+   "alt": [
+    "https://www.ti.com/lit/ds/symlink/cd4528.pdf",
+    "https://www.onsemi.com/download/data-sheet/pdf/mc14528b-d.pdf",
+    "https://www.onsemi.com/download/data-sheet/pdf/mc14528-d.pdf",
+    "https://assets.nexperia.com/documents/data-sheet/HEF4528B.pdf"
+   ]
+  }
+ ],
+ "4531": [
+  {
+   "url": "https://www.ti.com/lit/ds/symlink/cd4531b.pdf",
+   "alt": [
+    "https://www.ti.com/lit/ds/symlink/cd4531.pdf",
+    "https://www.onsemi.com/download/data-sheet/pdf/mc14531b-d.pdf",
+    "https://www.onsemi.com/download/data-sheet/pdf/mc14531-d.pdf",
+    "https://assets.nexperia.com/documents/data-sheet/HEF4531B.pdf"
+   ]
+  }
+ ],
+ "4538": [
+  {
+   "url": "https://www.ti.com/lit/ds/symlink/cd4538b.pdf",
+   "alt": [
+    "https://www.ti.com/lit/ds/symlink/cd4538.pdf",
+    "https://www.onsemi.com/download/data-sheet/pdf/mc14538b-d.pdf",
+    "https://www.onsemi.com/download/data-sheet/pdf/mc14538-d.pdf",
+    "https://assets.nexperia.com/documents/data-sheet/HEF4538B.pdf"
+   ]
+  }
+ ],
+ "4553": [
+  {
+   "url": "https://www.ti.com/lit/ds/symlink/cd4553b.pdf",
+   "alt": [
+    "https://www.ti.com/lit/ds/symlink/cd4553.pdf",
+    "https://www.onsemi.com/download/data-sheet/pdf/mc14553b-d.pdf",
+    "https://www.onsemi.com/download/data-sheet/pdf/mc14553-d.pdf",
+    "https://assets.nexperia.com/documents/data-sheet/HEF4553B.pdf"
+   ]
+  }
+ ],
+ "4557": [
+  {
+   "url": "https://www.ti.com/lit/ds/symlink/cd4557b.pdf",
+   "alt": [
+    "https://www.ti.com/lit/ds/symlink/cd4557.pdf",
+    "https://www.onsemi.com/download/data-sheet/pdf/mc14557b-d.pdf",
+    "https://www.onsemi.com/download/data-sheet/pdf/mc14557-d.pdf",
+    "https://assets.nexperia.com/documents/data-sheet/HEF4557B.pdf"
+   ]
+  }
+ ],
+ "4584": [
+  {
+   "url": "https://www.ti.com/lit/ds/symlink/cd4584b.pdf",
+   "alt": [
+    "https://www.ti.com/lit/ds/symlink/cd4584.pdf",
+    "https://www.onsemi.com/download/data-sheet/pdf/mc14584b-d.pdf",
+    "https://www.onsemi.com/download/data-sheet/pdf/mc14584-d.pdf",
+    "https://assets.nexperia.com/documents/data-sheet/HEF4584B.pdf"
+   ]
+  }
+ ],
+ "4174": [
+  {
+   "url": "https://www.ti.com/lit/ds/symlink/cd40174b.pdf",
+   "alt": [
+    "https://www.ti.com/lit/ds/symlink/cd40174.pdf",
+    "https://www.onsemi.com/download/data-sheet/pdf/mc140174b-d.pdf",
+    "https://www.onsemi.com/download/data-sheet/pdf/mc140174-d.pdf",
+    "https://assets.nexperia.com/documents/data-sheet/HEF40174B.pdf",
+    "https://www.ti.com/lit/ds/symlink/cd4174b.pdf",
+    "https://www.ti.com/lit/ds/symlink/cd4174.pdf",
+    "https://www.onsemi.com/download/data-sheet/pdf/mc14174b-d.pdf",
+    "https://www.onsemi.com/download/data-sheet/pdf/mc14174-d.pdf",
+    "https://assets.nexperia.com/documents/data-sheet/HEF4174B.pdf"
+   ]
+  }
+ ],
+ "40097": [
+  {
+   "url": "https://www.ti.com/lit/ds/symlink/cd40097b.pdf",
+   "alt": [
+    "https://www.ti.com/lit/ds/symlink/cd40097.pdf",
+    "https://www.onsemi.com/download/data-sheet/pdf/mc140097b-d.pdf",
+    "https://www.onsemi.com/download/data-sheet/pdf/mc140097-d.pdf",
+    "https://assets.nexperia.com/documents/data-sheet/HEF40097B.pdf",
+    "https://www.onsemi.com/download/data-sheet/pdf/mc14503b-d.pdf"
+   ]
+  }
+ ],
+ "40101": [
+  {
+   "url": "https://www.ti.com/lit/ds/symlink/cd40101b.pdf",
+   "alt": [
+    "https://www.ti.com/lit/ds/symlink/cd40101.pdf",
+    "https://www.onsemi.com/download/data-sheet/pdf/mc140101b-d.pdf",
+    "https://www.onsemi.com/download/data-sheet/pdf/mc140101-d.pdf",
+    "https://assets.nexperia.com/documents/data-sheet/HEF40101B.pdf"
+   ]
+  }
+ ],
+ "40163": [
+  {
+   "url": "https://www.ti.com/lit/ds/symlink/cd40161b.pdf",
+   "alt": [
+    "https://www.ti.com/lit/ds/symlink/cd40163b.pdf",
+    "https://www.ti.com/lit/ds/symlink/cd40163.pdf",
+    "https://www.onsemi.com/download/data-sheet/pdf/mc140163b-d.pdf",
+    "https://www.onsemi.com/download/data-sheet/pdf/mc140163-d.pdf",
+    "https://assets.nexperia.com/documents/data-sheet/HEF40163B.pdf"
+   ]
+  }
+ ],
+ "CGS74CT2524": [
+  {
+   "url": "https://www.ti.com/lit/ds/symlink/cgs74ct2524.pdf",
+   "alt": [
+    "https://www.ti.com/lit/ds/symlink/cgs74c2525.pdf"
+   ]
+  }
+ ],
+ "LH0042": [
+  {
+   "url": "https://www.ti.com/lit/ds/symlink/lh0042.pdf"
+  }
+ ],
+ "LM301": [
+  {
+   "url": "https://www.ti.com/lit/ds/symlink/lm301a.pdf",
+   "alt": [
+    "https://www.ti.com/lit/ds/symlink/lm101a-n.pdf",
+    "https://www.ti.com/lit/ds/symlink/lm301a-n.pdf"
+   ]
+  }
+ ],
+ "LS7082": [
+  {
+   "url": "https://lsicsi.com/datasheets/LS7082-LS7083.pdf",
+   "alt": [
+    "https://www.lsicsi.com/pdfs/Data_Sheets/LS7082.pdf"
+   ]
+  }
+ ],
+ "MCP3208": [
+  {
+   "url": "https://ww1.microchip.com/downloads/en/DeviceDoc/21298e.pdf",
+   "alt": [
+    "https://ww1.microchip.com/downloads/aemDocuments/documents/APID/ProductDocuments/DataSheets/21298e.pdf"
+   ]
+  }
+ ],
+ "SMP11": [
+  {
+   "url": "https://www.analog.com/media/en/technical-documentation/obsolete-data-sheets/SMP11.pdf"
+  }
+ ],
+ "IR4428STR": [
+  {
+   "url": "https://www.infineon.com/dgdl/ir4426.pdf",
+   "alt": [
+    "https://www.infineon.com/dgdl/ir4428.pdf"
+   ]
+  }
+ ],
+ "BC141": [
+  {
+   "url": "https://www.onsemi.com/download/data-sheet/pdf/bc141-d.pdf",
+   "alt": [
+    "https://www.st.com/resource/en/datasheet/bc141.pdf",
+    "https://assets.nexperia.com/documents/data-sheet/BC141.pdf",
+    "https://www.onsemi.com/download/data-sheet/pdf/bc141a-d.pdf"
+   ]
+  }
+ ],
+ "BC177": [
+  {
+   "url": "https://www.onsemi.com/download/data-sheet/pdf/bc177-d.pdf",
+   "alt": [
+    "https://www.st.com/resource/en/datasheet/bc177.pdf",
+    "https://assets.nexperia.com/documents/data-sheet/BC177.pdf",
+    "https://www.onsemi.com/download/data-sheet/pdf/bc177a-d.pdf"
+   ]
+  }
+ ],
+ "BC238": [
+  {
+   "url": "https://www.onsemi.com/download/data-sheet/pdf/bc238-d.pdf",
+   "alt": [
+    "https://www.st.com/resource/en/datasheet/bc238.pdf",
+    "https://assets.nexperia.com/documents/data-sheet/BC238.pdf",
+    "https://www.onsemi.com/download/data-sheet/pdf/bc238a-d.pdf"
+   ]
+  }
+ ],
+ "BC307": [
+  {
+   "url": "https://www.onsemi.com/download/data-sheet/pdf/bc307-d.pdf",
+   "alt": [
+    "https://www.st.com/resource/en/datasheet/bc307.pdf",
+    "https://assets.nexperia.com/documents/data-sheet/BC307.pdf",
+    "https://www.onsemi.com/download/data-sheet/pdf/bc307a-d.pdf"
+   ]
+  }
+ ],
+ "BC308": [
+  {
+   "url": "https://www.onsemi.com/download/data-sheet/pdf/bc308-d.pdf",
+   "alt": [
+    "https://www.st.com/resource/en/datasheet/bc308.pdf",
+    "https://assets.nexperia.com/documents/data-sheet/BC308.pdf",
+    "https://www.onsemi.com/download/data-sheet/pdf/bc308a-d.pdf"
+   ]
+  }
+ ],
+ "BC337": [
+  {
+   "url": "https://www.onsemi.com/download/data-sheet/pdf/bc337-d.pdf"
+  }
+ ],
+ "BD646": [
+  {
+   "url": "https://www.onsemi.com/download/data-sheet/pdf/bd646-d.pdf",
+   "alt": [
+    "https://www.st.com/resource/en/datasheet/bd646.pdf",
+    "https://assets.nexperia.com/documents/data-sheet/BD646.pdf",
+    "https://www.onsemi.com/download/data-sheet/pdf/bd646a-d.pdf"
+   ]
+  }
+ ],
+ "BD705": [
+  {
+   "url": "https://www.onsemi.com/download/data-sheet/pdf/bd705-d.pdf",
+   "alt": [
+    "https://www.st.com/resource/en/datasheet/bd705.pdf",
+    "https://assets.nexperia.com/documents/data-sheet/BD705.pdf",
+    "https://www.onsemi.com/download/data-sheet/pdf/bd705a-d.pdf"
+   ]
+  }
+ ],
+ "BD709": [
+  {
+   "url": "https://www.onsemi.com/download/data-sheet/pdf/bd709-d.pdf",
+   "alt": [
+    "https://www.st.com/resource/en/datasheet/bd709.pdf",
+    "https://assets.nexperia.com/documents/data-sheet/BD709.pdf",
+    "https://www.onsemi.com/download/data-sheet/pdf/bd709a-d.pdf"
+   ]
+  }
+ ],
+ "BD905": [
+  {
+   "url": "https://www.onsemi.com/download/data-sheet/pdf/bd905-d.pdf",
+   "alt": [
+    "https://www.st.com/resource/en/datasheet/bd905.pdf",
+    "https://assets.nexperia.com/documents/data-sheet/BD905.pdf",
+    "https://www.onsemi.com/download/data-sheet/pdf/bd905a-d.pdf"
+   ]
+  }
+ ],
+ "BD940": [
+  {
+   "url": "https://www.st.com/resource/en/datasheet/bd939.pdf",
+   "alt": [
+    "https://www.onsemi.com/download/data-sheet/pdf/bd939-d.pdf"
+   ]
+  }
+ ],
+ "BDX87": [
+  {
+   "url": "https://www.onsemi.com/download/data-sheet/pdf/bdx87-d.pdf",
+   "alt": [
+    "https://www.st.com/resource/en/datasheet/bdx87.pdf",
+    "https://assets.nexperia.com/documents/data-sheet/BDX87.pdf",
+    "https://www.onsemi.com/download/data-sheet/pdf/bdx87a-d.pdf"
+   ]
+  }
+ ],
+ "BF199": [
+  {
+   "url": "https://www.onsemi.com/download/data-sheet/pdf/bf199-d.pdf",
+   "alt": [
+    "https://www.st.com/resource/en/datasheet/bf199.pdf",
+    "https://assets.nexperia.com/documents/data-sheet/BF199.pdf",
+    "https://www.onsemi.com/download/data-sheet/pdf/bf199a-d.pdf"
+   ]
+  }
+ ],
+ "BUV61": [
+  {
+   "url": "https://www.onsemi.com/download/data-sheet/pdf/buv61-d.pdf",
+   "alt": [
+    "https://www.st.com/resource/en/datasheet/buv61.pdf",
+    "https://assets.nexperia.com/documents/data-sheet/BUV61.pdf",
+    "https://www.onsemi.com/download/data-sheet/pdf/buv61a-d.pdf"
+   ]
+  }
+ ],
+ "IRL640": [
+  {
+   "url": "https://www.vishay.com/docs/91303/irl640.pdf",
+   "alt": [
+    "https://www.onsemi.com/download/data-sheet/pdf/irl640-d.pdf",
+    "https://www.st.com/resource/en/datasheet/irl640.pdf",
+    "https://assets.nexperia.com/documents/data-sheet/IRL640.pdf",
+    "https://www.onsemi.com/download/data-sheet/pdf/irl640a-d.pdf"
+   ]
+  }
+ ],
+ "P36NF06": [
+  {
+   "url": "https://www.onsemi.com/download/data-sheet/pdf/p36nf06-d.pdf",
+   "alt": [
+    "https://www.st.com/resource/en/datasheet/p36nf06.pdf",
+    "https://assets.nexperia.com/documents/data-sheet/P36NF06.pdf",
+    "https://www.onsemi.com/download/data-sheet/pdf/p36nf06a-d.pdf"
+   ]
+  }
+ ],
+ "SGSF462": [
+  {
+   "url": "https://www.onsemi.com/download/data-sheet/pdf/sgsf462-d.pdf",
+   "alt": [
+    "https://www.st.com/resource/en/datasheet/sgsf462.pdf",
+    "https://assets.nexperia.com/documents/data-sheet/SGSF462.pdf",
+    "https://www.onsemi.com/download/data-sheet/pdf/sgsf462a-d.pdf"
+   ]
+  }
+ ],
+ "TAG137D2": [
+  {
+   "url": "https://www.onsemi.com/download/data-sheet/pdf/tag137d2-d.pdf",
+   "alt": [
+    "https://www.st.com/resource/en/datasheet/tag137d2.pdf",
+    "https://assets.nexperia.com/documents/data-sheet/TAG137D2.pdf",
+    "https://www.onsemi.com/download/data-sheet/pdf/tag137d2a-d.pdf"
+   ]
+  }
+ ],
+ "TIP30A": [
+  {
+   "url": "https://www.onsemi.com/download/data-sheet/pdf/tip30c-d.pdf"
+  }
+ ],
+ "TIP142": [
+  {
+   "url": "https://www.onsemi.com/download/data-sheet/pdf/tip140-d.pdf",
+   "alt": [
+    "https://www.st.com/resource/en/datasheet/tip142.pdf"
+   ]
+  }
+ ],
+ "2N2906": [
+  {
+   "url": "https://www.onsemi.com/download/data-sheet/pdf/p2n2907a-d.pdf"
+  }
+ ],
+ "2N5193": [
+  {
+   "url": "https://www.st.com/resource/en/datasheet/2n5192.pdf",
+   "alt": [
+    "https://www.onsemi.com/download/data-sheet/pdf/2n5193-d.pdf",
+    "https://www.st.com/resource/en/datasheet/2n5193.pdf",
+    "https://assets.nexperia.com/documents/data-sheet/2N5193.pdf",
+    "https://www.onsemi.com/download/data-sheet/pdf/2n5193a-d.pdf"
+   ]
+  }
+ ],
+ "2N5336": [
+  {
+   "url": "https://www.onsemi.com/download/data-sheet/pdf/2n5336-d.pdf",
+   "alt": [
+    "https://www.st.com/resource/en/datasheet/2n5336.pdf",
+    "https://assets.nexperia.com/documents/data-sheet/2N5336.pdf",
+    "https://www.onsemi.com/download/data-sheet/pdf/2n5336a-d.pdf"
+   ]
+  }
+ ],
+ "2N6516": [
+  {
+   "url": "https://www.onsemi.com/download/data-sheet/pdf/2n6515-d.pdf",
+   "alt": [
+    "https://www.onsemi.com/download/data-sheet/pdf/2n6517-d.pdf"
+   ]
+  }
+ ],
+ "2N6519": [
+  {
+   "url": "https://www.onsemi.com/download/data-sheet/pdf/2n6520-d.pdf",
+   "alt": [
+    "https://www.onsemi.com/download/data-sheet/pdf/2n6519-d.pdf"
+   ]
+  }
+ ],
+ "BC108": [
+  {
+   "url": "https://www.st.com/resource/en/datasheet/bc107.pdf"
+  }
+ ],
+ "BC109": [
+  {
+   "url": "https://www.st.com/resource/en/datasheet/bc107.pdf"
+  }
+ ],
+ "BC338": [
+  {
+   "url": "https://www.onsemi.com/download/data-sheet/pdf/bc337-d.pdf"
+  }
+ ],
+ "BC338-16": [
+  {
+   "url": "https://www.onsemi.com/download/data-sheet/pdf/bc337-d.pdf"
+  }
+ ],
+ "BT136-500": [
+  {
+   "url": "https://assets.nexperia.com/documents/data-sheet/BT136-500.pdf",
+   "alt": [
+    "https://assets.nexperia.com/documents/data-sheet/BT136.pdf",
+    "https://www.we-online.com/BT136-500.pdf"
+   ]
+  }
+ ],
+ "1.5KE7V5": [
+  {
+   "url": "https://www.st.com/resource/en/datasheet/1.5ke15a.pdf"
+  }
+ ],
+ "1.5KE12A": [
+  {
+   "url": "https://www.st.com/resource/en/datasheet/1.5ke15a.pdf"
+  }
+ ],
+ "1.5KE24A": [
+  {
+   "url": "https://www.st.com/resource/en/datasheet/1.5ke15a.pdf"
+  }
+ ],
+ "1.5KE11CA": [
+  {
+   "url": "https://www.st.com/resource/en/datasheet/1.5ke15a.pdf"
+  }
+ ],
+ "BZW06-6V4": [
+  {
+   "url": "https://www.st.com/resource/en/datasheet/bzw06-28.pdf",
+   "alt": [
+    "https://www.st.com/resource/en/datasheet/bzw06.pdf"
+   ]
+  }
+ ],
+ "BZW06-11V": [
+  {
+   "url": "https://www.st.com/resource/en/datasheet/bzw06-28.pdf",
+   "alt": [
+    "https://www.st.com/resource/en/datasheet/bzw06.pdf"
+   ]
+  }
+ ],
+ "BZW06-37B": [
+  {
+   "url": "https://www.st.com/resource/en/datasheet/bzw06-28.pdf",
+   "alt": [
+    "https://www.st.com/resource/en/datasheet/bzw06.pdf"
+   ]
+  }
+ ],
+ "BZW06-P44": [
+  {
+   "url": "https://www.st.com/resource/en/datasheet/bzw06-28.pdf",
+   "alt": [
+    "https://www.st.com/resource/en/datasheet/bzw06.pdf"
+   ]
+  }
+ ],
+ "BZW50-39B": [
+  {
+   "url": "https://www.st.com/resource/en/datasheet/bzw50.pdf",
+   "alt": [
+    "https://www.st.com/resource/en/datasheet/bzw50-10.pdf"
+   ]
+  }
+ ],
+ "1N3890": [
+  {
+   "url": "https://www.vishay.com/docs/93358/1n3889.pdf",
+   "alt": [
+    "https://www.onsemi.com/download/data-sheet/pdf/1n3889-d.pdf"
+   ]
+  }
+ ],
+ "P600M": [
+  {
+   "url": "https://www.vishay.com/docs/88692/p600a.pdf",
+   "alt": [
+    "https://www.diodes.com/assets/Datasheets/ds28003.pdf"
+   ]
+  }
+ ],
+ "BYW27": [
+  {
+   "url": "https://www.vishay.com/docs/86028/byw27.pdf"
+  }
+ ],
+ "BYW88": [
+  {
+   "url": "https://www.vishay.com/docs/86034/byw88.pdf",
+   "alt": [
+    "https://www.st.com/resource/en/datasheet/byw88.pdf"
+   ]
+  }
+ ],
+ "2W04G": [
+  {
+   "url": "https://www.diodes.com/assets/Datasheets/ds21208.pdf"
+  }
+ ],
+ "WL10F": [
+  {
+   "url": "https://www.diodes.com/assets/Datasheets/ds21216.pdf"
+  }
+ ],
+ "B40C1500": [
+  {
+   "url": "https://diotec.com/request/datasheet/b40c1500.pdf",
+   "alt": [
+    "https://diotec.com/tl_files/diotec/files/pdf/datasheets/b40c1500.pdf"
+   ]
+  }
+ ],
+ "B80C1500": [
+  {
+   "url": "https://diotec.com/request/datasheet/b40c1500.pdf",
+   "alt": [
+    "https://diotec.com/tl_files/diotec/files/pdf/datasheets/b40c1500.pdf"
+   ]
+  }
+ ],
+ "B250C1500": [
+  {
+   "url": "https://diotec.com/request/datasheet/b40c1500.pdf",
+   "alt": [
+    "https://diotec.com/tl_files/diotec/files/pdf/datasheets/b40c1500.pdf"
+   ]
+  }
+ ],
+ "B250C2000": [
+  {
+   "url": "https://diotec.com/request/datasheet/b40c1500.pdf",
+   "alt": [
+    "https://diotec.com/tl_files/diotec/files/pdf/datasheets/b40c1500.pdf"
+   ]
+  }
+ ],
+ "BZX55C2V7": [
+  {
+   "url": "https://www.vishay.com/docs/85604/bzx55.pdf"
+  }
+ ],
+ "BZX55C3V3": [
+  {
+   "url": "https://www.vishay.com/docs/85604/bzx55.pdf"
+  }
+ ],
+ "BZX55C3V6": [
+  {
+   "url": "https://www.vishay.com/docs/85604/bzx55.pdf"
+  }
+ ],
+ "BZX55C3V9": [
+  {
+   "url": "https://www.vishay.com/docs/85604/bzx55.pdf"
+  }
+ ],
+ "BZX55C4V3": [
+  {
+   "url": "https://www.vishay.com/docs/85604/bzx55.pdf"
+  }
+ ],
+ "BZX55C5V1": [
+  {
+   "url": "https://www.vishay.com/docs/85604/bzx55.pdf"
+  }
+ ],
+ "BZX55C5V6": [
+  {
+   "url": "https://www.vishay.com/docs/85604/bzx55.pdf"
+  }
+ ],
+ "BZX55C6V2": [
+  {
+   "url": "https://www.vishay.com/docs/85604/bzx55.pdf"
+  }
+ ],
+ "BZX55C7V5": [
+  {
+   "url": "https://www.vishay.com/docs/85604/bzx55.pdf"
+  }
+ ],
+ "BZX55C13": [
+  {
+   "url": "https://www.vishay.com/docs/85604/bzx55.pdf"
+  }
+ ],
+ "BZX55C15": [
+  {
+   "url": "https://www.vishay.com/docs/85604/bzx55.pdf"
+  }
+ ],
+ "BZX55C20": [
+  {
+   "url": "https://www.vishay.com/docs/85604/bzx55.pdf"
+  }
+ ],
+ "BZX55C30": [
+  {
+   "url": "https://www.vishay.com/docs/85604/bzx55.pdf"
+  }
+ ],
+ "BZX55C33": [
+  {
+   "url": "https://www.vishay.com/docs/85604/bzx55.pdf"
+  }
+ ],
+ "BZX55C36": [
+  {
+   "url": "https://www.vishay.com/docs/85604/bzx55.pdf"
+  }
+ ],
+ "BZX55C47": [
+  {
+   "url": "https://www.vishay.com/docs/85604/bzx55.pdf"
+  }
+ ],
+ "BZX55C82": [
+  {
+   "url": "https://www.vishay.com/docs/85604/bzx55.pdf"
+  }
+ ],
+ "BZX85C6V8": [
+  {
+   "url": "https://www.onsemi.com/download/data-sheet/pdf/bzx85c9v1-d.pdf"
+  }
+ ],
+ "BZX85C8V2": [
+  {
+   "url": "https://www.onsemi.com/download/data-sheet/pdf/bzx85c9v1-d.pdf"
+  }
+ ],
+ "BZX85C10": [
+  {
+   "url": "https://www.onsemi.com/download/data-sheet/pdf/bzx85c9v1-d.pdf"
+  }
+ ],
+ "BZX85C24": [
+  {
+   "url": "https://www.onsemi.com/download/data-sheet/pdf/bzx85c9v1-d.pdf"
+  }
+ ],
+ "BZX85C27": [
+  {
+   "url": "https://www.onsemi.com/download/data-sheet/pdf/bzx85c9v1-d.pdf"
+  }
+ ],
+ "BZX85C43": [
+  {
+   "url": "https://www.onsemi.com/download/data-sheet/pdf/bzx85c9v1-d.pdf"
+  }
+ ],
+ "BZX85C56": [
+  {
+   "url": "https://www.onsemi.com/download/data-sheet/pdf/bzx85c9v1-d.pdf"
+  }
+ ],
+ "BZX85C62": [
+  {
+   "url": "https://www.onsemi.com/download/data-sheet/pdf/bzx85c9v1-d.pdf"
+  }
+ ],
+ "BZX85C68": [
+  {
+   "url": "https://www.onsemi.com/download/data-sheet/pdf/bzx85c9v1-d.pdf"
+  }
+ ],
+ "BZX85C160": [
+  {
+   "url": "https://www.onsemi.com/download/data-sheet/pdf/bzx85c9v1-d.pdf"
+  }
+ ],
+ "BZX79C22": [
+  {
+   "url": "https://www.onsemi.com/download/data-sheet/pdf/bzx79c2v4-d.pdf"
+  }
+ ],
+ "BZX83C3V0": [
+  {
+   "url": "https://www.vishay.com/docs/85606/bzx83.pdf",
+   "alt": [
+    "https://www.vishay.com/docs/85605/bzx83.pdf"
+   ]
+  }
+ ],
+ "BZX83C11": [
+  {
+   "url": "https://www.vishay.com/docs/85606/bzx83.pdf",
+   "alt": [
+    "https://www.vishay.com/docs/85605/bzx83.pdf"
+   ]
+  }
+ ],
+ "BZX83C12": [
+  {
+   "url": "https://www.vishay.com/docs/85606/bzx83.pdf",
+   "alt": [
+    "https://www.vishay.com/docs/85605/bzx83.pdf"
+   ]
+  }
+ ],
+ "BZX83C18": [
+  {
+   "url": "https://www.vishay.com/docs/85606/bzx83.pdf",
+   "alt": [
+    "https://www.vishay.com/docs/85605/bzx83.pdf"
+   ]
+  }
+ ],
+ "BZX83C39": [
+  {
+   "url": "https://www.vishay.com/docs/85606/bzx83.pdf",
+   "alt": [
+    "https://www.vishay.com/docs/85605/bzx83.pdf"
+   ]
+  }
+ ],
+ "1N4732A": [
+  {
+   "url": "https://www.onsemi.com/download/data-sheet/pdf/1n4728a-d.pdf",
+   "alt": [
+    "https://www.vishay.com/docs/85816/1n4728a.pdf"
+   ]
+  }
+ ],
+ "4N25": [
+  {
+   "url": "https://www.vishay.com/docs/83725/4n25.pdf"
+  }
+ ],
+ "CNY17": [
+  {
+   "url": "https://www.vishay.com/docs/83606/cny17.pdf"
+  }
+ ],
+ "CNY17F-2": [
+  {
+   "url": "https://www.vishay.com/docs/83607/cny17f.pdf"
+  }
+ ],
+ "SFH610-2": [
+  {
+   "url": "https://www.vishay.com/docs/83662/sfh610a.pdf"
+  }
+ ],
+ "PS2502-4": [
+  {
+   "url": "https://www.renesas.com/us/en/document/dst/ps2502-1-ps2502-2-ps2502-4-data-sheet"
+  }
+ ],
+ "BPW34": [
+  {
+   "url": "https://www.vishay.com/docs/81521/bpw34.pdf"
+  }
+ ],
+ "BPW46": [
+  {
+   "url": "https://www.vishay.com/docs/81524/bpw46.pdf"
+  }
+ ],
+ "BP104": [
+  {
+   "url": "https://dammedia.osram.info/media/resource/hires/osram-dam-2495862/BP%20104%20S_EN.pdf"
+  }
+ ],
+ "ITR8307": [
+  {
+   "url": "https://everlighteurope.com/index.php?controller=attachment&id_attachment=5385"
+  }
+ ],
+ "TSHA6203": [
+  {
+   "url": "https://www.vishay.com/docs/81020/tsha620.pdf"
+  }
  ]
 }

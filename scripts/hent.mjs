@@ -18,12 +18,12 @@ const fileFor = url => {
 };
 
 const jobs = new Map(); // fil -> url
-for (const list of Object.values(kilder)) for (const s of list) if (/^https?:/.test(s.url)) jobs.set(fileFor(s.url), s.url);
+for (const list of Object.values(kilder)) for (const s of list) if (/^https?:/.test(s.url) && !s.alt) jobs.set(fileFor(s.url), s.url);
 
-async function download(file, url) {
+async function download(file, url, quiet = false) {
   const dest = path.join(root, file);
   if (fs.existsSync(dest)) return true;
-  for (let attempt = 1; attempt <= 3; attempt++) {
+  for (let attempt = 1; attempt <= (quiet ? 1 : 3); attempt++) {
     try {
       const r = await fetch(url, { headers: { 'User-Agent': 'Mozilla/5.0' }, signal: AbortSignal.timeout(120000) });
       if (!r.ok) throw new Error('HTTP ' + r.status);
@@ -32,10 +32,23 @@ async function download(file, url) {
       fs.writeFileSync(dest, buf);
       return true;
     } catch (e) {
-      if (attempt === 3) { console.error('FEJL', file, url, e.message); return false; }
+      if (attempt === 3) { if (!quiet) console.error('FEJL', file, url, e.message); return false; }
     }
   }
 }
+
+// En kilde kan have "alt": [url, ...]. Virker url ikke, prøves de andre i rækkefølge,
+// og den første, der giver en PDF, skrives tilbage som url i kilder.json.
+let kilderChanged = false;
+for (const list of Object.values(kilder)) for (const s of list) {
+  if (!s.alt?.length) continue;
+  for (const u of [s.url, ...s.alt]) {
+    if (!/^https?:/.test(u)) { if (fs.existsSync(path.join(root, u))) { s.url = u; break; } continue; }
+    if (await download(fileFor(u), u, true)) { s.url = u; break; }
+  }
+  if (fs.existsSync(path.join(root, fileFor(s.url)))) { delete s.alt; kilderChanged = true; }
+}
+if (kilderChanged) fs.writeFileSync(path.join(root, 'kilder.json'), JSON.stringify(kilder, null, 1) + '\n');
 
 const failed = new Set();
 const queue = [...jobs];
@@ -45,9 +58,11 @@ await Promise.all(Array.from({ length: 6 }, async () => {
 
 const index = {};
 for (const [part, list] of Object.entries(kilder)) {
-  const files = list.map(s => ({ title: s.title || 'Datablad', url: fileFor(s.url) }))
+  const files = list.filter(s => !s.alt).map(s => ({ title: s.title || 'Datablad', url: fileFor(s.url) }))
     .filter(x => !failed.has(x.url) && fs.existsSync(path.join(root, x.url)));
   if (files.length) index[part] = files;
 }
 fs.writeFileSync(path.join(root, 'index.json'), JSON.stringify(index, null, 1) + '\n');
+const missing = Object.entries(kilder).filter(([, l]) => l.some(s => s.alt)).map(([p]) => p);
+if (missing.length) console.log('Ingen virkende kilde endnu:', missing.join(', '));
 console.log(`${jobs.size} filer, ${failed.size} fejlede, ${Object.keys(index).length} partnumre i index.json`);

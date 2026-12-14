@@ -1,0 +1,28 @@
+name: Hent datablade
+# Henter nye datablade fra kilder.json og lægger dem som artifact (skriver ikke selv til repoet).
+# Filerne tjekkes og committes bagefter.
+on:
+  push:
+    branches: [main]
+    paths: [kilder.json, scripts/hent.mjs, .github/workflows/hent.yml]
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  hent:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: node scripts/hent.mjs | tee hent.log
+      - run: |
+          mkdir -p ud/datablade
+          git ls-files --others --exclude-standard datablade | xargs -r -I{} cp {} ud/datablade/
+          cp kilder.json index.json hent.log ud/
+      - uses: actions/upload-artifact@v4
+        with:
+          name: datablade
+          path: ud
+          retention-days: 7
